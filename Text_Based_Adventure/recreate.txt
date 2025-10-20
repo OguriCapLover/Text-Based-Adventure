@@ -1,0 +1,5 @@
+You decide to go on a nice outing with Oguri Cap instead of practicing. Now you get to decide where you want to go,
+the park, or the cafe.
+
+1: Park
+2: Cafe

@@ -1,0 +1,8 @@
+You decide to do some basic training inorder to prepare her for her upcoming races. You do the basic stuff like running
+laps around the track, swimming, and even dabbling in a little bit of shogi. As the time goes by and you practice for
+her upcoming debut race, the date approaches and soon enough it is the time for the race.
+
+Oguri Cap absolutely slams the race, winning with a major gap between her and the other horses. After the race to
+celebrate, you can either go out to eat again or go back to the academy.
+1: Go eat
+2: Go back
